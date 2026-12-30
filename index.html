@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f7f9">
+  <meta name="description" content="smallyu 的脉脉归档，收录 2023 年 9 月至 2025 年 12 月的 1,010 条社区身份帖。">
+  <title>smallyu · 脉脉归档</title>
+  <link rel="stylesheet" href="./style.css?v=1">
+  <script src="./archive-data.js?v=1010.1" defer></script>
+  <script src="./archive.js?v=1" defer></script>
+</head>
+<body>
+  <a class="skip" href="#entries">跳到归档正文</a>
+  <main class="shell">
+    <header class="site-header">
+      <h1>smallyu 的脉脉归档</h1>
+      <a href="https://weibo.smallyu.net/">微博归档 ↗</a>
+    </header>
+    <p class="summary">2023.09 – 2025.12　·　1,010 条社区身份帖</p>
+    <section class="layout" id="entries" aria-label="脉脉时间线" tabindex="-1">
+      <aside class="rail">
+        <nav id="years" aria-label="按年份浏览"></nav>
+      </aside>
+      <div class="feed">
+        <form id="filters" role="search" hidden>
+          <label class="search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input type="search" name="q" aria-label="搜索帖子正文" placeholder="搜索帖子" autocomplete="off">
+          </label>
+          <label class="scope"><input type="checkbox" name="allYears">跨年搜索</label>
+          <button type="reset" hidden>重置</button>
+          <span id="results-status" role="status"></span>
+        </form>
+        <noscript>请启用 JavaScript 浏览这份归档。</noscript>
+        <ol id="posts" role="list"></ol>
+      </div>
+    </section>
+  </main>
+  <footer class="shell"><span>更新于 2026.12.30</span><button id="top">回到顶部 ↑</button></footer>
+  <template id="post">
+    <li>
+      <article>
+        <div class="post-body"></div>
+        <div class="meta">
+          <a class="permalink" title="此条归档的链接"><time></time></a>
+          <span class="stats"></span>
+        </div>
+      </article>
+    </li>
+  </template>
+</body>
+</html>
